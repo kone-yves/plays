@@ -39,3 +39,10 @@ button:active{
     align-items: center;
     gap: 10px;
 }
+
+/* ---------- Responsive ---------- */
+*{ box-sizing: border-box; }
+body{ min-height: 100vh; height: auto; padding: 16px; }
+.conteneur{ width: min(100%, 440px); padding: clamp(20px, 6vw, 40px); }
+input:not([type="radio"]), button{ width: 100%; max-width: 320px; min-height: 44px; font-size: 16px; }
+.conteneur h1, .result{ text-align: center; overflow-wrap: anywhere; }
